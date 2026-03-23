@@ -1,0 +1,28 @@
+name: bk_konseling
+description: Aplikasi BK Konseling - SMK Tinta Emas Indonesia
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database lokal
+  sqflite: ^2.3.2
+  path: ^1.8.3
+
+  # State management ringan
+  provider: ^6.1.2
+
+  # UI tambahan
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
