@@ -482,8 +482,8 @@ class _MoodTrackerPageState extends State<MoodTrackerPage>
               mood.name,
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontSize: 10,
-                fontWeight: FontWeight.w600,
+                fontSize: 9,
+                fontWeight: FontWeight.w500,
                 color: disabled ? Colors.grey.shade400 : mood.color,
               ),
             ),
